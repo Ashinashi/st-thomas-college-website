@@ -90,7 +90,7 @@ const Canteen: React.FC = () => {
 
           {/* IMAGE */}
           <motion.img
-            src="https://images.unsplash.com/photo-1552566626-52f8b828add9"
+            src="/images/campus/yvidh1.jpg"
             alt="Cafeteria"
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}

@@ -80,8 +80,8 @@ const Hostel: React.FC = () => {
             {/* IMAGES */}
             <div className="grid md:grid-cols-2 gap-6 mt-6">
               {[
-                "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
-                "https://images.unsplash.com/photo-1560184897-ae75f418493e",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/Hostel-1.jpg",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/Hostel-1.jpg",
               ].map((img, i) => (
                 <motion.img
                   key={i}
@@ -125,8 +125,8 @@ const Hostel: React.FC = () => {
             {/* IMAGES */}
             <div className="grid md:grid-cols-2 gap-6 mt-6">
               {[
-                "https://images.unsplash.com/photo-1554995207-c18c203602cb",
-                "https://images.unsplash.com/photo-1560185127-6ed189bf02f4",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/Hostel-1.jpg",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/Hostel-1.jpg",
               ].map((img, i) => (
                 <motion.img
                   key={i}

@@ -82,9 +82,9 @@ const Library: React.FC = () => {
           {/* IMAGE GALLERY */}
           <div className="grid md:grid-cols-3 gap-6 mt-10">
             {[
-              "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f",
-              "https://images.unsplash.com/photo-1507842217343-583bb7270b66",
-              "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+              "https://www.stthomascollege.ac.in/wp-content/uploads/2024/12/libraryg1.jpg",
+              "https://www.stthomascollege.ac.in/wp-content/uploads/2024/12/libraryg2.jpg",
+              "https://www.stthomascollege.ac.in/wp-content/uploads/2024/12/libraryg3.jpg",
             ].map((img, i) => (
               <motion.img
                 key={i}

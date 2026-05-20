@@ -78,7 +78,7 @@ const Health: React.FC = () => {
 
             {/* IMAGE */}
             <motion.img
-              src="https://images.unsplash.com/photo-1580281657527-47e4e8d7f4f5"
+              src="/images/campus/vismaya1.jpg"
               alt="Health Facility"
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -116,7 +116,7 @@ const Health: React.FC = () => {
 
             {/* IMAGE */}
             <motion.img
-              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b"
+              src="/images/campus/vismaya2.jpg"
               alt="Gym"
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}

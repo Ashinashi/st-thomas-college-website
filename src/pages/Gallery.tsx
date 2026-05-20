@@ -5,9 +5,9 @@ import PageBanner from "../components/PageBanner";
 import Footer from "../components/Footer";
 
 const images = [
-  "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
-  "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
-  "https://images.unsplash.com/photo-1529429617124-95b109e86bb8",
+  "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery1.jpg",
+  "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery2.jpg",
+  "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery3.jpg",
 ];
 
 const Gallery: React.FC = () => {

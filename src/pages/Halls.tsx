@@ -55,8 +55,8 @@ const Halls: React.FC = () => {
             {/* IMAGES */}
             <div className="grid md:grid-cols-2 gap-6 mt-6">
               {[
-                "https://images.unsplash.com/photo-1505373877841-8d25f7d46678",
-                "https://images.unsplash.com/photo-1511578314322-379afb476865",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/11/Conference-room.jpg",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/11/seminar-hall.jpg",
               ].map((img, i) => (
                 <motion.img
                   key={i}
@@ -101,8 +101,8 @@ const Halls: React.FC = () => {
             {/* IMAGES */}
             <div className="grid md:grid-cols-2 gap-6 mt-6">
               {[
-                "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b",
-                "https://images.unsplash.com/photo-1588072432836-e10032774350",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/11/Conference-room1.jpg",
+                "https://www.stthomascollege.ac.in/wp-content/uploads/2024/11/seminar-hall1.jpg",
               ].map((img, i) => (
                 <motion.img
                   key={i}

@@ -67,7 +67,7 @@ const people = [
         qualification: "PhD",
         exp: "15 years",
         email: "bibinvincent@stthomascollege.ac.in",
-        img: ""
+        img: "https://www.stthomascollege.ac.in/wp-content/uploads/2026/03/0W6A0986_cropped_processed_by_imagy.jpg"
       }
     ]
   },
@@ -117,7 +117,7 @@ const people = [
         qualification: "Ph.D",
         exp: "15 years",
         email: "bibinvincent@stthomascollege.ac.in",
-        img: ""
+        img: "https://www.stthomascollege.ac.in/wp-content/uploads/2026/03/0W6A0986_cropped_processed_by_imagy.jpg"
       },
       {
         name: "Dr. Manoj Kumar T",

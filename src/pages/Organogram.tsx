@@ -28,7 +28,7 @@ const Organogram: React.FC = () => {
           {/* PDF VIEWER */}
           <div className="w-full h-[80vh] rounded-xl overflow-hidden border">
             <iframe
-              src="/organogram-new.pdf"
+              src="/organogram.pdf"
               title="Organogram PDF"
               className="w-full h-full"
             />
@@ -37,7 +37,7 @@ const Organogram: React.FC = () => {
           {/* OPEN IN NEW TAB */}
           <div className="mt-4">
             <a
-              href="/organogram-new.pdf"
+              href="/organogram.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 font-semibold underline"

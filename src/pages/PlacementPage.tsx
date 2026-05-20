@@ -24,7 +24,7 @@ const PlacementPage = () => {
       {/* HERO */}
       <section className="relative h-[70vh] flex items-center overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+          src="/images/campus/vismaya3.jpg"
           className="absolute inset-0 w-full h-full object-cover"
         />
 
@@ -78,7 +78,7 @@ const PlacementPage = () => {
 
           <AnimatedSection direction="right">
             <motion.img
-              src="https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+              src="/images/campus/spike1.jpg"
               whileHover={{ scale: 1.05 }}
               className="rounded-lg shadow-lg"
             />
@@ -135,7 +135,7 @@ const PlacementPage = () => {
                 className="bg-background border rounded shadow-sm overflow-hidden"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1573496799515-eebbb63814f2"
+                  src="/images/campus/spike1.jpg"
                   className="h-48 w-full object-cover"
                 />
                 <div className="p-5">

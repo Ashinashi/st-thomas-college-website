@@ -96,7 +96,7 @@ const International: React.FC = () => {
 
             {/* IMAGE */}
             <motion.img
-              src="https://images.unsplash.com/photo-1523580494863-6f3031224c94"
+              src="/images/campus/spike1.jpg"
               alt="Exchange Program"
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -138,7 +138,7 @@ const International: React.FC = () => {
 
             {/* IMAGE */}
             <motion.img
-              src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d"
+              src="https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery8.jpg"
               alt="International Collaboration"
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}

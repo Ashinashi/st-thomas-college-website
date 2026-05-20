@@ -5,7 +5,7 @@ const AIML = () => {
     <ProgrammeLayout
       title="B.Tech CSE (AI & ML)"
       intake="60 Seats"
-      image="https://images.unsplash.com/photo-1677442136019-21780ecad995"
+      image="/images/campus/spike1.jpg"
       description="AI & ML focuses on intelligent systems, machine learning, and data-driven applications. Students build models and work on real-world AI solutions."
     />
   );

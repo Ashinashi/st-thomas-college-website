@@ -22,7 +22,7 @@ const Disclosure: React.FC = () => {
           {/* ✅ PDF FULL VIEW */}
           <div className="w-full h-[80vh] border rounded-xl overflow-hidden shadow-md">
             <iframe
-              src="/pdfs/Mandatory-Disclosure-New.pdf"
+              src="/pdfs/Mandatory-Disclosure-2024.pdf"
               title="Mandatory Disclosure PDF"
               className="w-full h-full"
             />

@@ -14,7 +14,7 @@ const Approvals: React.FC = () => {
      ===================================== */
 
   const ugcLink =
-    "https://yourdomain.com/pdfs/ugc-2f.pdf";
+    "/2F.pdf";
 
   const eoaList = [
     {
@@ -291,7 +291,7 @@ const Approvals: React.FC = () => {
               </h2>
               <div className="grid md:grid-cols-2 gap-5">
                 <a
-                  href="/pdfs/naac-certificate.pdf"
+                  href="/pdfs/NAAC_Certificate_2024.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block p-5 rounded-xl border bg-gray-50 hover:bg-orange-600 hover:text-white transition duration-300 shadow-sm hover:shadow-lg"
@@ -311,7 +311,7 @@ const Approvals: React.FC = () => {
               </h2>
               <div className="grid md:grid-cols-2 gap-5">
                 <a
-                  href="/pdfs/nba-certificate.pdf"
+                  href="/pdfs/NBA-Certificate-CSE-CE-2024.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block p-5 rounded-xl border bg-gray-50 hover:bg-red-600 hover:text-white transition duration-300 shadow-sm hover:shadow-lg"

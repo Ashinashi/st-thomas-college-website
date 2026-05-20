@@ -6,22 +6,22 @@ import AnimatedSection, { staggerContainer, staggerItem } from "../components/An
 const facilities = [
   {
     title: "Library",
-    img: "https://images.unsplash.com/photo-1521587760476-6c12a4b040da",
+    img: "https://www.stthomascollege.ac.in/wp-content/uploads/2024/11/Library.jpg",
     desc: "A vast collection of books, journals, and digital resources for academic excellence.",
   },
   {
     title: "Laboratories",
-    img: "https://images.unsplash.com/photo-1581093588401-12bfc6f6c8b0",
+    img: "https://www.stthomascollege.ac.in/wp-content/uploads/2024/06/20231110122514__MG_6284.jpg",
     desc: "Advanced labs equipped with modern technology for hands-on learning.",
   },
   {
     title: "Hostel",
-    img: "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+    img: "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/Hostel-1.jpg",
     desc: "Comfortable and secure accommodation facilities for students.",
   },
   {
     title: "Sports",
-    img: "https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf",
+    img: "https://www.stthomascollege.ac.in/wp-content/uploads/2024/06/spike-1.jpg",
     desc: "Indoor and outdoor sports facilities to promote physical well-being.",
   },
 ];
@@ -33,7 +33,7 @@ const FacilitiesPage = () => {
       {/* HERO */}
       <section className="relative h-[60vh] flex items-center justify-center">
         <img
-          src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d"
+          src="https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery8.jpg"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/70" />

@@ -209,13 +209,13 @@ const AboutPage = () => {
             aboutImg3, 
             aboutHero,
             "https://www.stthomascollege.ac.in/wp-content/uploads/2025/09/DSC03364.jpg",
-            "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1470&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1525921429624-4f9b6710052d?q=80&w=1469&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1606761568499-6d2451b08c66?q=80&w=1374&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1470&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1470&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1470&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=1470&auto=format&fit=crop"
+            "/images/campus/spike1.jpg",
+            "/images/campus/rapido2.jpg",
+            "/images/campus/spike1.jpg",
+            "/images/campus/vismaya3.jpg",
+            "/images/campus/rapido4.jpg",
+            "/images/campus/spike1.jpg",
+            "/images/campus/rapido4.jpg"
           ].map((img, i) => (
             <img
               key={i}

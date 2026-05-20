@@ -101,8 +101,8 @@ const Amenity: React.FC = () => {
           {/* IMAGE GALLERY */}
           <div className="grid md:grid-cols-2 gap-6">
             {[
-              "https://images.unsplash.com/photo-1562774053-701939374585",
-              "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+              "/images/campus/rapido2.jpg",
+              "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery8.jpg",
             ].map((img, i) => (
               <motion.img
                 key={i}

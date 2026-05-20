@@ -17,7 +17,7 @@ const ResearchPage = () => {
       {/* HERO */}
       <section className="relative h-[60vh] flex items-center">
         <img
-          src="https://images.unsplash.com/photo-1532094349884-543bc11b234d"
+          src="/images/campus/rapido3.jpg"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/80" />
